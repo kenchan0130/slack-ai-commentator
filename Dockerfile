@@ -10,7 +10,7 @@ RUN go mod download
 COPY . .
 RUN GOOS=$TARGETOS GOARCH=$TARGETARCH go build -trimpath -ldflags "-s -w" -o /out/slack-ai-commentator .
 
-FROM alpine:3.24.3
+FROM alpine:3.24.4
 COPY --from=builder /out/slack-ai-commentator /app/slack-ai-commentator
 
 # The rules are stored here. A named volume mounted here takes over this ownership.
