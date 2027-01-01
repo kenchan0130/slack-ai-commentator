@@ -1,5 +1,5 @@
 # Build on the runner's native platform and cross-compile, instead of emulating the target platform.
-FROM --platform=$BUILDPLATFORM golang:1.27.3 AS builder
+FROM --platform=$BUILDPLATFORM golang:1.27.5 AS builder
 
 ARG TARGETOS
 ARG TARGETARCH
